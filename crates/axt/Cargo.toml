@@ -1,0 +1,70 @@
+[package]
+name = "axt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+argon2 = { workspace = true }
+async-trait = { workspace = true }
+axum = { workspace = true }
+axum-extra = { workspace = true }
+cookie = { workspace = true }
+jsonwebtoken = { workspace = true }
+rust-embed = { workspace = true }
+mime_guess = { workspace = true }
+percent-encoding = { workspace = true }
+clap = { workspace = true }
+config = { workspace = true }
+dotenvy = { workspace = true }
+inquire = { workspace = true }
+image = { workspace = true }
+ipnet = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+strum = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+tower = { workspace = true }
+tower-http = { workspace = true }
+tracing = { workspace = true }
+tracing-appender = { workspace = true }
+tracing-subscriber = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+utoipa-scalar = { workspace = true }
+utoipa-swagger-ui = { workspace = true }
+uuid = { workspace = true }
+validator = { workspace = true }
+derive_more = { workspace = true }
+
+connectrpc = { workspace = true }
+connectrpc-reflection = { workspace = true }
+buffa = { workspace = true }
+buffa-types = { workspace = true }
+
+jiff = { workspace = true }
+toasty = { workspace = true }
+toasty-cli = { workspace = true }
+
+wtransport = { workspace = true, optional = true }
+
+[features]
+webtransport = ["dep:wtransport"]
+
+[build-dependencies]
+connectrpc-build = { workspace = true }
+
+[dev-dependencies]
+base64 = { workspace = true }
+connectrpc = { workspace = true, features = ["client"] }
+connectrpc-reflection = { workspace = true, features = ["client"] }
+tokio-tungstenite = { workspace = true }
+tokio-postgres = { workspace = true }
+futures-util = { workspace = true }
+wtransport = { workspace = true, features = ["dangerous-configuration"] }
+
+[lints]
+workspace = true
